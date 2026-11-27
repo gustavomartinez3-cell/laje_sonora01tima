@@ -240,18 +240,15 @@
     background-color: var(--branco);
     border: 3px solid var(--tinta);
     flex: 1 1 340px;
-    display: flex;
-    flex-direction: column;
   }
 
   .card-texto {
     padding: 24px;
-    flex: 1;
   }
 
   .card-info {
-    margin-top: auto;
-    padding: 16px 24px;
+    margin-top: 20px;
+    padding-top: 16px;
     border-top: 2px solid var(--concreto-escuro);
     font-weight: 600;
     font-size: 15px;
